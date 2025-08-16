@@ -1,0 +1,40 @@
+// Book Structure Management
+#include <stdio.h>
+#include <math.h>
+
+struct library {
+	char bookname;
+	int price;
+};
+
+//Declaring global variable
+struct library a[5];
+int i;
+
+void input() {
+	a[0].bookname ='A';
+	a[0].price =12;
+	a[1].bookname ='B';
+	a[1].price =12;
+	a[2].bookname ='C'; 
+	a[2].price =177;
+	a[3].bookname ='D'; 
+	a[3].price =180;
+	a[4].bookname ='E'; 
+	a[4].price =15;
+
+}
+void output () {
+	for(i=0; i<=4; i++) {
+		printf("%c\n",a[i].bookname);
+		printf("%d",a[i].price);
+
+	}
+}
+
+int main()
+{
+	input();
+	output();
+	return 0;
+}
